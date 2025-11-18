@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Una imagen de portada para la aplicación DocuFlow.",
+      "imageUrl": "/Portada.png",
+      "imageHint": "portada"
+    },
+    {
+      "id": "invoice-template",
+      "description": "Icon representing an invoice document.",
+      "imageUrl": "https://images.unsplash.com/photo-1633544325196-bcf8bf81ead0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbnZvaWNlJTIwaWNvbnxlbnwwfHx8fDE3NjM0ODYyNzh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "invoice icon"
+    },
+    {
+      "id": "letter-template",
+      "description": "Icon representing a formal letter.",
+      "imageUrl": "https://images.unsplash.com/photo-1613396725648-b37f63b856a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZXR0ZXIlMjBpY29ufGVufDB8fHx8MTc2MzQ4NjI3OHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "letter icon"
+    },
+    {
+      "id": "report-template",
+      "description": "Icon representing a business report.",
+      "imageUrl": "https://images.unsplash.com/photo-1659885785824-3e72856b8fef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXBvcnQlMjBpY29ufGVufDB8fHx8MTc2MzQ4NjI3OHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "report icon"
+    }
+  ]
+}
